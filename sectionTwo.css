@@ -1,0 +1,17 @@
+.sec2{
+  height: 50vh;
+  align-content: center;
+}
+.sec2 .h2{
+text-align: center;
+
+padding: 50px;
+padding-bottom: 10px;
+}
+
+.sec2 .p2{
+  justify-self: center;
+  width:60%;
+  text-align: center;
+  padding-bottom: 50px;
+}

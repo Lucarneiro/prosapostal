@@ -1,0 +1,46 @@
+*{
+  margin:0px;
+  text-decoration: none;
+  font-family: "IBM Plex Sans";
+}
+
+.h1{
+font-family: "Playfair";
+font-size: 4rem;
+text-align: center;
+padding: 50px;
+padding-bottom: 10px;
+}
+
+.p{
+  justify-self: center;
+  width:60%;
+  font-family: "IBM Plex Sans";
+
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.btn1{
+  background-color: black;
+  color: white;
+  padding: 15px 20px;
+  margin-bottom: 50px;
+  display: block;
+  justify-self: center;
+  border-radius: 3px;
+
+}
+
+.h2{
+  font-family: "Playfair";
+  font-size: 2rem;
+  padding: 50px 0 10px 0;
+}
+
+.p2{
+  font-family: "IBM Plex Sans";
+  padding: 10px 0 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5rem;
+}
